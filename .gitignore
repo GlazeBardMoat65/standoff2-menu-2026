@@ -1,0 +1,8 @@
+# rq2j-42c74c
+node_modules/
+.bundle/
+*.gem
+tmp/
+target/
+dist/
+# page-rq2j-42c74c
