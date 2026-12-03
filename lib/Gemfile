@@ -1,0 +1,5 @@
+# standoff2-menu-2026 gems (build rq2j-42c74c)
+source "https://rubygems.org"
+
+gem "minitest"
+# page-rq2j-42c74c
