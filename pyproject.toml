@@ -1,0 +1,17 @@
+[project]
+name = "standoff2-menu-2026"
+version = "0.3.0"
+description = "Sample preset printer for Standoff 2"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+standoff2-menu-2026 = "standoff2_menu_2026.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# page-rq2j-42c74c
